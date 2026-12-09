@@ -1,0 +1,11 @@
+{
+  "node": "@shinapi/n8n-nodes-shinapi.shinApi",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": ["Utility"],
+  "alias": ["search", "web search", "japan", "japanese"],
+  "resources": {
+    "credentialDocumentation": [{ "url": "https://docs.shinapi.com/integrations/n8n/" }],
+    "primaryDocumentation": [{ "url": "https://docs.shinapi.com/integrations/n8n/" }]
+  }
+}

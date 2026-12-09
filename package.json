@@ -1,0 +1,48 @@
+{
+  "name": "@shinapi/n8n-nodes-shinapi",
+  "version": "0.1.1",
+  "description": "Search Japanese web pages from n8n with ShinAPI, in a workflow or as an AI agent's tool.",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "search",
+    "japan",
+    "japanese"
+  ],
+  "homepage": "https://docs.shinapi.com/integrations/n8n/",
+  "license": "MIT",
+  "author": {
+    "name": "ShinAPI",
+    "email": "support@shinapi.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ShinAPISearch/n8n-nodes-shinapi.git"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/ShinApiApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/ShinApi/ShinApi.node.js"
+    ]
+  },
+  "scripts": {
+    "build": "n8n-node build",
+    "lint": "n8n-node lint"
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "1.5.1",
+    "eslint": "9.39.5",
+    "n8n-workflow": "3.5.0",
+    "typescript": "6.0.3"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}
