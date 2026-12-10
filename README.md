@@ -1,8 +1,7 @@
 # ShinAPI for n8n
 
 Search Japanese web pages from [n8n](https://n8n.io) with [ShinAPI](https://shinapi.com), in a workflow or as an AI
-agent's tool. A search returns passages as their publishers wrote them, each with its page's address, its publisher and
-a credit line.
+agent's tool. A search returns pages' addresses, each with its publisher, a short excerpt and a credit line.
 
 ## Install
 
