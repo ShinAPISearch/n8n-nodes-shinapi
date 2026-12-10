@@ -1,6 +1,6 @@
 {
   "name": "@shinapi/n8n-nodes-shinapi",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Search Japanese web pages from n8n with ShinAPI, in a workflow or as an AI agent's tool.",
   "keywords": [
     "n8n-community-node-package",

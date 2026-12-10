@@ -1,7 +1,7 @@
 # ShinAPI for n8n
 
 Search Japanese web pages from [n8n](https://n8n.io) with [ShinAPI](https://shinapi.com), in a workflow or as an AI
-agent's tool. A search returns pages' addresses, each with its publisher, a short excerpt and a credit line.
+agent's tool. A search returns pages' addresses, each with its publisher and a short excerpt.
 
 ## Install
 
@@ -19,7 +19,7 @@ The **ShinAPI** node has one action, **Search web pages**:
 - **Query**: what to search for, in Japanese. Only pages written in Japanese are indexed, so translate a question in
   another language first; keep names such as NISA or iPhone as written.
 - **Max Results**: how many documents to return, from 1 to 32. The default is 8.
-- **Simplify**: on by default, each result gives its title, url, publisher, published_date, license, attribution and
+- **Simplify**: on by default, each result gives its title, url, publisher, published_date and
   content. Turn it off for every field, the score, author, image and favicon among them.
 - **Options**: **Include Domains** searches only the sites named, **Exclude Domains** leaves sites out, and **Exclude
   Text** leaves out passages holding a phrase. Separate several with commas: `,`, `，` and `、` all part them.
@@ -31,7 +31,7 @@ a `hint` where the search can tell why: `ask_in_japanese` means the query was a 
 
 Connect the node to an **AI Agent** as a tool. Set **Query** to let the model define it, so the model writes the query,
 and tell the model in the agent's prompt to search in Japanese. The agent reads the results and can answer in any
-language. Show the `attribution` of each result you use.
+language. Cite the `url` of each result you use.
 
 ## What it sends
 

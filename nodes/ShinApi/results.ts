@@ -1,14 +1,6 @@
 import type { IDataObject, INodeExecutionData } from "n8n-workflow";
 
-export const SIMPLE_FIELDS = [
-  "title",
-  "url",
-  "publisher",
-  "published_date",
-  "license",
-  "attribution",
-  "content",
-] as const;
+export const SIMPLE_FIELDS = ["title", "url", "publisher", "published_date", "content"] as const;
 
 const isObject = (value: unknown): value is IDataObject =>
   typeof value === "object" && value !== null && !Array.isArray(value);
